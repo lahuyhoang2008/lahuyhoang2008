@@ -10,7 +10,7 @@
 **Date of Birth:** 19/6/2008
 
 <!-- Replace YOUR_IMAGE_URL with a publicly accessible image URL -->
-<img src="photos/profile.jpg" alt="Profile Photo" width="180">
+<img src="" alt="Profile Photo" width="180">
 
 ---
 
